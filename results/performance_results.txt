@@ -1,0 +1,88 @@
+================================================================================
+HEAP PERFORMANCE TEST RESULTS
+================================================================================
+
+
+Binary Heap
+--------------------------------------------------------------------------------
+delete_min_100                : Time=0.000399s, Ops/sec=250,376
+delete_min_1000               : Time=0.006374s, Ops/sec=156,887
+delete_min_10000              : Time=0.092894s, Ops/sec=107,649
+delete_min_500                : Time=0.003690s, Ops/sec=135,490
+delete_min_5000               : Time=0.049969s, Ops/sec=100,062
+insert_random_100             : Time=0.000207s, Ops/sec=482,160
+insert_random_1000            : Time=0.002204s, Ops/sec=453,679
+insert_random_10000           : Time=0.017533s, Ops/sec=570,356
+insert_random_500             : Time=0.000999s, Ops/sec=500,551
+insert_random_5000            : Time=0.011634s, Ops/sec=429,764
+insert_reverse_100            : Time=0.000404s, Ops/sec=247,341
+insert_reverse_1000           : Time=0.007180s, Ops/sec=139,282
+insert_reverse_10000          : Time=0.066818s, Ops/sec=149,660
+insert_reverse_500            : Time=0.002586s, Ops/sec=193,379
+insert_reverse_5000           : Time=0.029286s, Ops/sec=170,733
+insert_sorted_100             : Time=0.000122s, Ops/sec=817,661
+insert_sorted_1000            : Time=0.001174s, Ops/sec=851,499
+insert_sorted_10000           : Time=0.006455s, Ops/sec=1,549,163
+insert_sorted_500             : Time=0.000529s, Ops/sec=944,822
+insert_sorted_5000            : Time=0.003080s, Ops/sec=1,623,377
+mixed_100                     : Time=0.000680s, Ops/sec=306,017
+mixed_1000                    : Time=0.007280s, Ops/sec=286,817
+mixed_10000                   : Time=0.117677s, Ops/sec=170,807
+mixed_500                     : Time=0.004644s, Ops/sec=224,385
+mixed_5000                    : Time=0.050974s, Ops/sec=198,099
+
+Skew Heap
+--------------------------------------------------------------------------------
+delete_min_100                : Time=0.000125s, Ops/sec=800,000
+delete_min_1000               : Time=0.001901s, Ops/sec=526,011
+delete_min_10000              : Time=0.029215s, Ops/sec=342,289
+delete_min_500                : Time=0.000854s, Ops/sec=585,686
+delete_min_5000               : Time=0.013269s, Ops/sec=376,821
+insert_random_100             : Time=0.000185s, Ops/sec=541,126
+insert_random_1000            : Time=0.002945s, Ops/sec=339,559
+insert_random_10000           : Time=0.020611s, Ops/sec=485,180
+insert_random_500             : Time=0.001544s, Ops/sec=323,897
+insert_random_5000            : Time=0.011314s, Ops/sec=441,946
+insert_reverse_100            : Time=0.000091s, Ops/sec=1,096,491
+insert_reverse_1000           : Time=0.000998s, Ops/sec=1,001,603
+insert_reverse_10000          : Time=0.008923s, Ops/sec=1,120,687
+insert_reverse_500            : Time=0.000546s, Ops/sec=916,086
+insert_reverse_5000           : Time=0.003700s, Ops/sec=1,351,278
+insert_sorted_100             : Time=0.000233s, Ops/sec=428,816
+insert_sorted_1000            : Time=0.002011s, Ops/sec=497,216
+insert_sorted_10000           : Time=0.025855s, Ops/sec=386,771
+insert_sorted_500             : Time=0.000875s, Ops/sec=571,625
+insert_sorted_5000            : Time=0.012685s, Ops/sec=394,163
+mixed_100                     : Time=0.001322s, Ops/sec=157,325
+mixed_1000                    : Time=0.144680s, Ops/sec=14,446
+mixed_10000                   : Time=2.351282s, Ops/sec=8,549
+mixed_500                     : Time=0.031843s, Ops/sec=32,755
+mixed_5000                    : Time=1.074841s, Ops/sec=9,397
+
+Pairing Heap
+--------------------------------------------------------------------------------
+delete_min_100                : Time=0.000263s, Ops/sec=380,084
+delete_min_1000               : Time=0.004976s, Ops/sec=200,977
+delete_min_10000              : Time=0.073364s, Ops/sec=136,307
+delete_min_500                : Time=0.002170s, Ops/sec=230,372
+delete_min_5000               : Time=0.031649s, Ops/sec=157,981
+insert_random_100             : Time=0.000098s, Ops/sec=1,017,294
+insert_random_1000            : Time=0.001147s, Ops/sec=872,068
+insert_random_10000           : Time=0.008606s, Ops/sec=1,161,967
+insert_random_500             : Time=0.000518s, Ops/sec=965,810
+insert_random_5000            : Time=0.005785s, Ops/sec=864,289
+insert_reverse_100            : Time=0.000147s, Ops/sec=678,887
+insert_reverse_1000           : Time=0.000818s, Ops/sec=1,222,942
+insert_reverse_10000          : Time=0.010256s, Ops/sec=975,029
+insert_reverse_500            : Time=0.000528s, Ops/sec=947,329
+insert_reverse_5000           : Time=0.004442s, Ops/sec=1,125,720
+insert_sorted_100             : Time=0.000093s, Ops/sec=1,072,961
+insert_sorted_1000            : Time=0.000827s, Ops/sec=1,208,751
+insert_sorted_10000           : Time=0.008245s, Ops/sec=1,212,856
+insert_sorted_500             : Time=0.000394s, Ops/sec=1,268,070
+insert_sorted_5000            : Time=0.006194s, Ops/sec=807,259
+mixed_100                     : Time=0.000668s, Ops/sec=311,517
+mixed_1000                    : Time=0.008130s, Ops/sec=257,082
+mixed_10000                   : Time=0.111031s, Ops/sec=181,030
+mixed_500                     : Time=0.003265s, Ops/sec=319,478
+mixed_5000                    : Time=0.051310s, Ops/sec=196,842
